@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="taskbar">#0ADAF5</color>
+    <!-- Pastel task colors -->
+    <color name="academics">#E3F2FD</color>   <!-- Light Blue -->
+    <color name="development">#E8F5E9</color> <!-- Light Green -->
+    <color name="dsa">#FFF3E0</color>         <!-- Light Orange -->
+    <color name="personal">#F3E5F5</color>    <!-- Light Purple -->
+    <color name="office">#E0F2F1</color>      <!-- Teal -->
+    <color name="home">#FFFDE7</color>        <!-- Yellow -->
+    <color name="grey">#716A6A</color>
+    <color name="blue">#152EC3</color>
+
+</resources>

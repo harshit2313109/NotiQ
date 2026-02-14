@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">NotiQ</string>
+    <string name="todo">TODO</string>
+    <string name="app_logo">App Logo</string>
+    <string name="to_do">To-Do</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="todo_">TODO</string>
+</resources>
